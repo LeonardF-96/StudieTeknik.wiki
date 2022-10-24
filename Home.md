@@ -14,3 +14,5 @@
 * [Lists](https://user-images.githubusercontent.com/79829934/197486743-f98fece2-0168-4dc0-be42-8e62ec2d77de.png)
 
 * [Paragraphs](https://user-images.githubusercontent.com/79829934/197486745-b1807d00-4358-48c4-a2a8-f157ffdfd39d.png)
+
+[Board](https://github.com/users/LeonardF-96/projects/1/views/1)
