@@ -1,3 +1,11 @@
 # StudieTeknik
 ### Målpind: [Se målpind](https://github.com/LeonardF-96/StudieTeknik/wiki/M%C3%A5lpinde)
 ### Mark down: [Mark Down: Tutorial](https://www.markdowntutorial.com/)
+![mk1](https://user-images.githubusercontent.com/79829934/197486729-8d303d39-86f3-4fda-b3d7-1f4bff4866f4.png)
+![mk2](https://user-images.githubusercontent.com/79829934/197486731-6166dd2b-eef0-4454-b2d0-42614876745d.png)
+![mk3](https://user-images.githubusercontent.com/79829934/197486736-bf9404d4-ba90-4431-87f7-b3ac98c98d30.png)
+![mk4](https://user-images.githubusercontent.com/79829934/197486740-601c181c-8532-4df7-b1a4-e611732fdd6e.png)
+![mk5](https://user-images.githubusercontent.com/79829934/197486742-adf4e2ed-e329-464b-9db1-e3433bce2509.png)
+![mk6](https://user-images.githubusercontent.com/79829934/197486743-f98fece2-0168-4dc0-be42-8e62ec2d77de.png)
+![mk7](https://user-images.githubusercontent.com/79829934/197486745-b1807d00-4358-48c4-a2a8-f157ffdfd39d.png)
+![mkcongratz](https://user-images.githubusercontent.com/79829934/197486747-f7099722-b954-4a35-8c5c-ec4b6862c377.png)
