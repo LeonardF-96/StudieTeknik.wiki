@@ -16,3 +16,7 @@
 * [Paragraphs](https://user-images.githubusercontent.com/79829934/197486745-b1807d00-4358-48c4-a2a8-f157ffdfd39d.png)
 
 [Board](https://github.com/users/LeonardF-96/projects/1/views/1)
+
+Softwareudviklingsmodeller:
+
+* I det første scenario virker vandfaldsmodellen til at være den mest passende, da det er 
