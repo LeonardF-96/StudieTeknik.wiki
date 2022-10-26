@@ -20,5 +20,12 @@
 Softwareudviklingsmodeller:
 
 * I det første scenario virker vandfaldsmodellen til at være den mest passende, da det er en enkelt udvikler der laver noget til intern brug.
+
 * Med et større projekt som et meget populært spil kan det være en god ide at inddrage klienterne i opbygningen af softwaren, så Agile virker bedst her.
+
 * Agile lader til at være det bedste valg her da der er tale om en større platform, der kan opleve designmæssige konsekvenser, skulle man ikke inddrage klienterne.
+
+User Story for søgemaskinen for H3 forløb:
+
+* Applikationen er en database over adskillige individer i en skole. Ved start af programmet bliver man mødt af en menu med tre valgmuligheder: Elev, Lærer og Fag. 
+Hver valgmulighed er repræsenteret af tre forskellige tal. Ved valg får man muligheden for at søge på en bestemt enhed/individ inde for denne gruppe.
