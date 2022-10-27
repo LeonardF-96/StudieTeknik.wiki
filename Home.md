@@ -28,4 +28,7 @@ Softwareudviklingsmodeller:
 User Story for søgemaskinen for H3 forløb:
 
 * Applikationen er en database over adskillige individer i en skole. Ved start af programmet bliver man mødt af en menu med tre valgmuligheder: Elev, Lærer og Fag. 
+
 Hver valgmulighed er repræsenteret af tre forskellige tal. Ved valg får man muligheden for at søge på en bestemt enhed/individ inde for denne gruppe.
+
+[Use case](https://user-images.githubusercontent.com/79829934/198226241-29ce03d3-25d3-434f-9073-22dea74958da.PNG)
